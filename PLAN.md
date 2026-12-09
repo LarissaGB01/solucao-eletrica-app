@@ -6,7 +6,7 @@ ported from `LarissaGB01/solucao_eletrica_backend` (Phase 5).
 
 Estimates assume part-time work. Total ≈ 75–90h plus the 14-day Play closed test.
 
-**Current phase:** 6, Hardening. In parallel: store publishing (Phases 7 and 8); iOS 1.0 is in App Store review since 2026-10-12.
+**Current phase:** 6, Hardening. In parallel: store publishing (Phases 7 and 8); iOS 1.0.1 is live; Google Play closed test is waiting for 12 testers.
 
 ---
 
@@ -116,8 +116,9 @@ Shared pieces: `combinarCampos` (domain), `calcular` (application), `features/fo
 - [ ] Play App Signing (on first upload), keystore secrets in GitHub Actions
 - [ ] Fastlane `supply`; CI builds a signed AAB on tag `v*`; `versionCode` = CI run number
 - [x] Play listing (pt-BR), privacy policy, data safety answers (`docs/play/`)
-- [ ] Google Play account validation (waiting on Google)
-- [ ] Internal track → closed test (12 testers, 14 days) → production
+- [x] Google Play account validation
+- [x] Closed testing release published
+- [ ] 12 testers opted in for 14 days → apply for production → production
 
 **Acceptance criteria**
 
