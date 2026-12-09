@@ -27,10 +27,13 @@ Calendário estimado (se tudo começar em 10/12):
 
 ### 1.1 Declarar o status de comerciante (≈ 10 min)
 
-- [ ] Play Console → faixa azul "Declare your trader status" → **View details**.
-- [ ] Responda se você atua como comerciante (regra da União Europeia). Para app gratuito, sem
+- [x] Play Console → faixa azul "Declare your trader status" → **View details**.
+- [x] Responda se você atua como comerciante (regra da União Europeia). Para app gratuito, sem
       anúncios nem compras, normalmente se declara **não comerciante** (decisão sua).
-- [ ] Salve e confira se a faixa sumiu.
+- [x] Salve e confira se a faixa sumiu.
+
+Feito: em **Manage account → Developer account**, "Trader status" aparece como **Non-trader**
+(conferido em 2026-12-09).
 
 ### 1.2 Conferir a faixa de teste fechado (≈ 10 min)
 
