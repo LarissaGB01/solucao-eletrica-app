@@ -2,6 +2,8 @@
 
 Tudo o que a ficha da loja precisa está nesta pasta. Passos na ordem:
 
+> Teste fechado (12 testadores por 14 dias) e pedido de produção: ver [teste-fechado.md](teste-fechado.md).
+
 ## 1. Chave de upload (uma vez só)
 
 Na pasta `android/`, gere a chave e guarde o arquivo e as senhas em local seguro (gerenciador de

@@ -96,7 +96,7 @@ Known small issues, none blocking:
 | Apply for production access, then publish                             | you + Google review | a few days     |
 | CI that builds and uploads a signed bundle on a version tag (Phase 7) | dev                 | ~3 h, optional |
 
-Full guide: [docs/play/README.md](docs/play/README.md).
+Full guide: [docs/play/README.md](docs/play/README.md). Closed test plan, step by step: [docs/play/teste-fechado.md](docs/play/teste-fechado.md).
 
 ### Android: run it locally
 
